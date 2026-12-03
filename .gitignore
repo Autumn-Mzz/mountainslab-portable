@@ -1,0 +1,26 @@
+# Build intermediates & portable distribution outputs
+obj_x64r/
+obj_*/
+dist/
+*.obj
+*.res
+*.pch
+*.pdb
+*.ilk
+*.lib
+*.exp
+*.exe
+*.zip
+*.log
+*.tmp
+*.ini
+*.db
+*.suo
+*.user
+*.VC.db*
+.vs/
+.vscode/
+
+# Ignore compiled binaries outside assets/, keep bundled theme resource DLLs
+*.dll
+!assets/*.dll

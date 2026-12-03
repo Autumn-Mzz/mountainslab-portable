@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SpatialFilter>
+  <Name>Mexican hat 7x7</Name>
+  <System>true</System>
+  <XSize>7</XSize>
+  <YSize>7</YSize>
+  <Square>true</Square>
+  <Divider>1</Divider>
+  <DividerText>1</DividerText>
+  <Buffer>
+    <element index="0">
+      <text>0</text>
+      <value>0</value>
+    </element>
+    <element index="1">
+      <text>0</text>
+      <value>0</value>
+    </element>
+    <element index="2">
+      <text>-1</text>
+      <value>-1</value>
+    </element>
+    <element index="3">
+      <text>-1</text>
+      <value>-1</value>
+    </element>
+    <element index="4">
+      <text>-1</text>
+      <value>-1</value>
+    </element>
+    <element index="5">
+      <text>0</text>
+      <value>0</value>
+    </element>
+    <element index="6">
+      <text>0</text>
+      <value>0</value>
+    </element>
+    <element index="7">
+      <text>0</text>
+      <value>0</value>
+    </element>
+    <element index="8">
+      <text>-1</text>
+      <value>-1</value>
+    </element>
+    <element index="9">
+      <text>-3</text>
+      <value>-3</value>
+    </element>
+    <element index="10">
+      <text>-3</text>
+      <value>-3</value>
+    </element>
+    <element index="11">
+      <text>-3</text>
+      <value>-3</value>
+    </element>
+    <element index="12">
+      <text>-1</text>
+      <value>-1</value>
+    </element>
+    <element index="13">
+      <text>0</text>
+      <value>0</value>
+    </element>
+    <element index="14">
+      <text>-1</text>
+      <value>-1</value>
+    </element>
+    <element index="15">
+      <text>-3</text>
+      <value>-3</value>
+    </element>
+    <element index="16">
+      <text>0</text>
+      <value>0</value>
+    </element>
+    <element index="17">
+      <text>7</text>
+      <value>7</value>
+    </element>
+    <element index="18">
+      <text>0</text>
+      <value>0</value>
+    </element>
+    <element index="19">
+      <text>-3</text>
+      <value>-3</value>
+    </element>
+    <element index="20">
+      <text>-1</text>
+      <value>-1</value>
+    </element>
+    <element index="21">
+      <text>-1</text>
+      <value>-1</value>
+    </element>
+    <element index="22">
+      <text>-3</text>
+      <value>-3</value>
+    </element>
+    <element index="23">
+      <text>7</text>
+      <value>7</value>
+    </element>
+    <element index="24">
+      <text>24</text>
+      <value>24</value>
+    </element>
+    <element index="25">
+      <text>7</text>
+      <value>7</value>
+    </element>
+    <element index="26">
+      <text>-3</text>
+      <value>-3</value>
+    </element>
+    <element index="27">
+      <text>-1</text>
+      <value>-1</value>
+    </element>
+    <element index="28">
+      <text>-1</text>
+      <value>-1</value>
+    </element>
+    <element index="29">
+      <text>-3</text>
+      <value>-3</value>
+    </element>
+    <element index="30">
+      <text>0</text>
+      <value>0</value>
+    </element>
+    <element index="31">
+      <text>7</text>
+      <value>7</value>
+    </element>
+    <element index="32">
+      <text>0</text>
+      <value>0</value>
+    </element>
+    <element index="33">
+      <text>-3</text>
+      <value>-3</value>
+    </element>
+    <element index="34">
+      <text>-1</text>
+      <value>-1</value>
+    </element>
+    <element index="35">
+      <text>0</text>
+      <value>0</value>
+    </element>
+    <element index="36">
+      <text>-1</text>
+      <value>-1</value>
+    </element>
+    <element index="37">
+      <text>-3</text>
+      <value>-3</value>
+    </element>
+    <element index="38">
+      <text>-3</text>
+      <value>-3</value>
+    </element>
+    <element index="39">
+      <text>-3</text>
+      <value>-3</value>
+    </element>
+    <element index="40">
+      <text>-1</text>
+      <value>-1</value>
+    </element>
+    <element index="41">
+      <text>0</text>
+      <value>0</value>
+    </element>
+    <element index="42">
+      <text>0</text>
+      <value>0</value>
+    </element>
+    <element index="43">
+      <text>0</text>
+      <value>0</value>
+    </element>
+    <element index="44">
+      <text>-1</text>
+      <value>-1</value>
+    </element>
+    <element index="45">
+      <text>-1</text>
+      <value>-1</value>
+    </element>
+    <element index="46">
+      <text>-1</text>
+      <value>-1</value>
+    </element>
+    <element index="47">
+      <text>0</text>
+      <value>0</value>
+    </element>
+    <element index="48">
+      <text>0</text>
+      <value>0</value>
+    </element>
+  </Buffer>
+</SpatialFilter>

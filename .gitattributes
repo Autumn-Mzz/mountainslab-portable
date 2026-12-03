@@ -1,0 +1,25 @@
+* text=auto
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.rc text eol=crlf
+*.txt text eol=crlf
+*.xml text eol=crlf
+*.manifest text eol=lf
+*.hpp text eol=lf
+*.h text eol=lf
+*.cpp text eol=lf
+*.md text eol=lf
+
+*.bin binary
+*.dll binary
+*.media binary
+*.sur binary
+*.pro binary
+*.vk4 binary
+*.opd binary
+*.opdx binary
+*.spm binary
+*.m11cube binary
+*.stl binary
+*.png binary
+*.ico binary

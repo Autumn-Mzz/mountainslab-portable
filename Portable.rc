@@ -1,0 +1,32 @@
+#include "Resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+#include <afxres.h>
+#undef APSTUDIO_READONLY_SYMBOLS
+
+#pragma code_page(65001)
+
+IDR_MAINFRAME ICON "assets\\Surface.ico"
+
+IDR_MAINFRAME MENU
+BEGIN
+    POPUP "文件(&F)"
+    BEGIN
+        MENUITEM "打开样本(&O)...", 4006
+        MENUITEM "保存文档(&S)...", 4007
+        MENUITEM SEPARATOR
+        MENUITEM "退出(&X)", 4028
+    END
+END
+
+STRINGTABLE
+BEGIN
+    IDR_MAINFRAME                 "MountainsLab® Premium 11 便携专业版\n无标题文档\nMountains\nMountains 文档 (*.mnt)\n.mnt\nMountainsLab.Document\nMountainsLab Document"
+    ID_INDICATOR_READY            "就绪"
+    ID_INDICATOR_CURSOR_DIM       "X: --  Y: --  Z: --"
+    ID_INDICATOR_PAGE_INFO        "页面 1/1"
+    ID_INDICATOR_ORIENT_PORTRAIT  "竖向"
+    ID_INDICATOR_ORIENT_LANDSCAPE "横向"
+    ID_INDICATOR_ZOOM             "100%"
+    ID_INDICATOR_ZOOMSLIDER       "缩放"
+END
